@@ -32,7 +32,19 @@ Nearly three decades of engineering. I started in semiconductor test systems and
 - **Rust, verification-first.** Python to author, Rust for whatever is hot, security-critical or unattended, proven against production traffic before cut-over.
 - **Retrieval pipelines that stay fresh.** One alert per failure mode, and a runbook for each alert.
 
-**Stack:** Python · Rust · C# · C++ · LangGraph · LangChain · DSPy · MCP · A2A · AWS Bedrock · Azure OpenAI · Kubernetes · Postgres · Neo4j · OpenTelemetry
+### Stack
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python · Rust · C# · C++ |
+| Agents and LLMs | LangGraph · LangChain · DSPy · MCP · A2A · Ragas · prompt caching · evals |
+| Models | OpenAI · Azure OpenAI · AWS Bedrock · Google Vertex AI · self-hosted models (vLLM) |
+| Low-code | Microsoft Power Platform · Copilot Studio · Power Automate · Dataverse · n8n |
+| Knowledge and data | Ontologies (OWL, Protégé, SPARQL) · Neo4j · GraphRAG · Text-to-SQL · Postgres and PostGIS · Snowflake · Weaviate · FAISS · Redis · Elasticsearch · Airflow |
+| Cloud | AWS · Azure · GCP · on-premise |
+| Delivery and CI/CD | Docker · Kubernetes · Helm · KubeVela · Argo CD · GitOps · GitHub Actions |
+| Rust runtime | Tokio · Axum · PyO3 · gRPC |
+| Observability | OpenTelemetry · Prometheus · Grafana · Loki · Tempo |
 
 ### Path
 
