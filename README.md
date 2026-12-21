@@ -8,9 +8,9 @@ Nearly three decades of engineering. I started in semiconductor test systems and
 
 > Python authors, Rust runs. The model proposes, code decides.
 
-| 29+ years | 14+ years | 15+ | 76x |
-| :-- | :-- | :-- | :-- |
-| building software that has to be right | semiconductor test systems and digital signal processing, close to the hardware | enterprise systems across ten industries | lower latency moving an agent runtime from Python to Rust |
+| 29+ years | 14+ years | 15+ | 5+ | 76x |
+| :-- | :-- | :-- | :-- | :-- |
+| building software that has to be right | semiconductor test systems and digital signal processing, close to the hardware | enterprise systems across ten industries | filed US patents in AI and LLM applications | lower latency moving an agent runtime from Python to Rust |
 
 ---
 
@@ -25,14 +25,22 @@ Nearly three decades of engineering. I started in semiconductor test systems and
 | [**RAG evaluation with DSPy and Ragas**](https://github.com/shramanpadhalni-web/RAG_Evaluation_ragas) | Prompt programming over prompt engineering, validated with synthetic test data. |
 | [**Healthcare ontology and QA**](https://github.com/shramanpadhalni-web/OntologyAndQAHealth) | An ontology built in Protégé, queried with SPARQL, with a generative model on top. |
 
+### How I lead
+
+- **A practice, not a project list.** Every engagement leaves behind a reference architecture, a delivery kit and an evaluation harness, so the next team starts where the last one finished.
+- **An AI CoE that ships.** A small central team owns the platform, the guardrails and the release gates. Business teams own the use cases. Every idea moves through gates from idea to pilot to production, with cost and risk visible at each one.
+- **Advise before you architect.** Start from the client's workflow, data and risk owner. Prove value with the cheapest thing that works, and say no early to use cases that won't survive production.
+- **One thread from pre-sales to production.** Whoever scopes the work is in the room when it ships. Estimates, architecture and the delivery plan come from the same people.
+- **Grow engineers by giving them a system.** Each engineer owns something in production end to end. Design reviews are where the teaching happens. Architects still write code.
+- **Governance built in, not bolted on.** Audit trails, data residency, model risk and responsible-AI checks are part of the architecture from day one.
+- **Hand over, don't hang on.** Runbooks, evaluations, dashboards and a trained client team. It's a success when they run it without us.
+
 ### How I build
 
 - **Plan and run.** A stateless planner and a stateful executor that owns memory, retries and the audit trail.
-- **Route before you reason.** Cache, schema and rules first; the cheapest model that passes evaluation for the rest.
-- **Five questions before every tool call.** Who is asking, can it reach this, is it allowed, can we afford it, can it be undone.
+- **Route before you reason.** Cache, schema and rules first, then the cheapest model that passes evaluation.
 - **Evals as release gates.** Confidence bounds, not averages, using the bit-error-rate statistics from my semiconductor test years.
 - **Rust, verification-first.** Python to author, Rust for whatever is hot, security-critical or unattended, proven against production traffic before cut-over.
-- **Retrieval pipelines that stay fresh.** One alert per failure mode, and a runbook for each alert.
 
 ### Stack
 
@@ -54,6 +62,6 @@ Semiconductor test systems and DSP → Silicon Valley → chief technical archit
 
 ### Elsewhere
 
-[Portfolio](https://claude.ai/u/shraman-padhalni) · [Medium](https://medium.com/@shramanpadhalni) · [LinkedIn](https://www.linkedin.com/in/hemchandrapadhalni/)
+[Portfolio](https://claude.ai/u/shraman-padhalni) for the guides and write-ups · [Medium](https://medium.com/@shramanpadhalni) for essays · [LinkedIn](https://www.linkedin.com/in/hemchandrapadhalni/) for the career story
 
 Hyderabad, India
