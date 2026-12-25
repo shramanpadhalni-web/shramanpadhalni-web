@@ -30,18 +30,23 @@ I architect enterprise AI systems end to end and build them for production, in P
 ### How I lead
 
 - **Scope it, then ship it.** I scope the work with the client and I'm still there when it goes live. Estimates come from the people who will build it.
-- **Cheapest thing that works first.** Prove value on the client's own data in weeks. Drop use cases early that won't survive production.
 - **One platform, many use cases.** A small core team owns the platform, the guardrails and the release gates. Business teams own the use cases.
-- **Engineers own something real.** Everyone on the team owns a piece of production, end to end. I teach in design reviews and pull requests, not slides.
 - **Guardrails are architecture.** Identity, audit trail, data residency and model risk are designed in on day one, not added before go-live.
-- **Hand over.** Runbooks, evals, dashboards and a trained client team. Done means they run it without me.
+- **Architects still write code.** Engineers grow by owning a piece of production end to end. I teach in design reviews and pull requests, not slides.
+- **Every engagement leaves a kit.** Reference architecture, delivery templates and an eval harness, so the next team starts ahead.
 
 ### How I build
 
-- **Plan and run.** A stateless planner and a stateful executor that owns memory, retries and the audit trail.
-- **Route before you reason.** Cache, schema and rules first, then the cheapest model that passes evaluation.
-- **Evals as release gates.** Confidence bounds, not averages, using the bit-error-rate statistics from my semiconductor test years.
-- **Rust, verification-first.** Python to author, Rust for whatever is hot, security-critical or unattended, proven against production traffic before cut-over.
+On the client's ground, from the first meeting to handover:
+
+1. **Discover.** Sit with the people who do the work. Map the workflow, the data, who owns the risk, and what "good" looks like in numbers.
+2. **Architect for their estate.** Their identity, network, data rules and budget, not a clean slate. Write down each decision and the options I turned down.
+3. **Prove it small.** A thin slice on real data in weeks, with an eval set from day one. If it doesn't beat today's process, we stop.
+4. **Build the hard parts myself.** Tool permissions, routing, the eval harness, the hot path. Python where it changes weekly, Rust where it runs hot or unattended.
+5. **Ship on evidence.** A release goes out when the confidence bound passes, not when the demo looks good. Cost and latency are tested like features.
+6. **Deploy into their stack.** Their cloud or on-premise, their CI/CD, their monitoring. Traces, budgets and rollback are in place before go-live.
+7. **Build the team with the system.** Each engineer, mine and the client's, owns a piece. I pair on the risky parts and review every design.
+8. **Hand over.** Runbooks, dashboards and on-call alongside their engineers. Done means they run it without me.
 
 ### Stack
 
