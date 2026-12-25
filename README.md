@@ -4,7 +4,7 @@
 
 I architect enterprise AI systems end to end and build them for production, in Python, Rust, C# and C++.
 
-Nearly three decades of engineering. I started in semiconductor test systems and digital signal processing, writing code close to the hardware, and worked across the whole stack from systems programming through middleware to UI. Today that full-stack depth goes into enterprise platforms and multi-agent systems. I sit between the architecture review and the pull request, and I stay until the client's own team can run what we built.
+29+ years of engineering, starting in semiconductor test systems and digital signal processing, full stack and close to the hardware. Today I run an AI practice and work forward deployed. I sit with the client, design the system, write the hard parts myself, and stay until their team can run it.
 
 > Python authors, Rust runs. The model proposes, code decides.
 
@@ -29,13 +29,12 @@ Nearly three decades of engineering. I started in semiconductor test systems and
 
 ### How I lead
 
-- **A practice, not a project list.** Every engagement leaves behind a reference architecture, a delivery kit and an evaluation harness, so the next team starts where the last one finished.
-- **An AI CoE that ships.** A small central team owns the platform, the guardrails and the release gates. Business teams own the use cases. Every idea moves through gates from idea to pilot to production, with cost and risk visible at each one.
-- **Advise before you architect.** Start from the client's workflow, data and risk owner. Prove value with the cheapest thing that works, and say no early to use cases that won't survive production.
-- **One thread from pre-sales to production.** Whoever scopes the work is in the room when it ships. Estimates, architecture and the delivery plan come from the same people.
-- **Grow engineers by giving them a system.** Each engineer owns something in production end to end. Design reviews are where the teaching happens. Architects still write code.
-- **Governance built in, not bolted on.** Audit trails, data residency, model risk and responsible-AI checks are part of the architecture from day one.
-- **Hand over, don't hang on.** Runbooks, evaluations, dashboards and a trained client team. It's a success when they run it without us.
+- **Scope it, then ship it.** I scope the work with the client and I'm still there when it goes live. Estimates come from the people who will build it.
+- **Cheapest thing that works first.** Prove value on the client's own data in weeks. Drop use cases early that won't survive production.
+- **One platform, many use cases.** A small core team owns the platform, the guardrails and the release gates. Business teams own the use cases.
+- **Engineers own something real.** Everyone on the team owns a piece of production, end to end. I teach in design reviews and pull requests, not slides.
+- **Guardrails are architecture.** Identity, audit trail, data residency and model risk are designed in on day one, not added before go-live.
+- **Hand over.** Runbooks, evals, dashboards and a trained client team. Done means they run it without me.
 
 ### How I build
 
